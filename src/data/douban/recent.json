@@ -1,5 +1,50 @@
 [
   {
+    "title": "长安的荔枝 / 长安的荔枝(电影版) / The Lychee Road",
+    "link": "https://movie.douban.com/subject/36185502/",
+    "cover": "/library/movie/p2926288464.webp",
+    "date": "2026-12-20",
+    "rating": 3,
+    "comment": "编剧和导演显然是将小说内容最精彩的部分都拍成片段然后做成电影，可惜了。",
+    "category": "movie"
+  },
+  {
+    "title": "两京十五日 / River of No Return",
+    "link": "https://movie.douban.com/subject/35235320/",
+    "cover": "/library/movie/p2937593221.webp",
+    "date": "2026-12-07",
+    "rating": 3,
+    "comment": "剪掉那些突如其来的回忆会更高分。op 好听但也不能一直听 op的呀。",
+    "category": "movie"
+  },
+  {
+    "title": "谷雨 / The Silent Storm",
+    "link": "https://movie.douban.com/subject/37109676/",
+    "cover": "/library/movie/p2936897680.webp",
+    "date": "2026-12-05",
+    "rating": 2,
+    "comment": "",
+    "category": "movie"
+  },
+  {
+    "title": "指环王：力量之戒 第三季 / The Lord of the Rings: The Rings of Power Season 3 / 指环王剧版 / 魔戒",
+    "link": "https://movie.douban.com/subject/36801678/",
+    "cover": "/library/movie/p2936827360.webp",
+    "date": "2026-12-02",
+    "rating": 3,
+    "comment": "太拖沓了呀",
+    "category": "movie"
+  },
+  {
+    "title": "欢迎来龙餐馆 / Once Upon a Time in the Middle East",
+    "link": "https://movie.douban.com/subject/35811064/",
+    "cover": "/library/movie/p2935109312.webp",
+    "date": "2026-11-30",
+    "rating": 4,
+    "comment": "",
+    "category": "movie"
+  },
+  {
     "title": "蓝溪镇 6 : 罗小黑战记·君清篇",
     "link": "https://book.douban.com/subject/38410832/",
     "cover": "/library/book/s35568694.webp",
@@ -223,50 +268,5 @@
     "rating": 4,
     "comment": "上价值部分还得学学。",
     "category": "movie"
-  },
-  {
-    "title": "我在北京送快递",
-    "link": "https://book.douban.com/subject/36150423/",
-    "cover": "/library/book/s34522268.webp",
-    "date": "2026-07-17",
-    "rating": 5,
-    "comment": "这本书很有趣，文笔流畅，就像作者说的，他写得很开心，读者读得也很开心。",
-    "category": "book"
-  },
-  {
-    "title": "血钻 / Blood Diamond / 血钻石(台) / 血腥钻石",
-    "link": "https://movie.douban.com/subject/1428175/",
-    "cover": "/library/movie/p1244017073.webp",
-    "date": "2026-07-13",
-    "rating": 4,
-    "comment": "挺有意思的",
-    "category": "movie"
-  },
-  {
-    "title": "奥本海默 / Oppenheimer",
-    "link": "https://movie.douban.com/subject/35593344/",
-    "cover": "/library/movie/p2876555451.webp",
-    "date": "2026-07-12",
-    "rating": 5,
-    "comment": "看不懂，但是我大为震惊",
-    "category": "movie"
-  },
-  {
-    "title": "盗梦空间 / Inception / 潜行凶间(港) / 全面启动(台)",
-    "link": "https://movie.douban.com/subject/3541415/",
-    "cover": "/library/movie/p513344864.webp",
-    "date": "2026-07-12",
-    "rating": 5,
-    "comment": "",
-    "category": "movie"
-  },
-  {
-    "title": "冰鉴",
-    "link": "https://book.douban.com/subject/1968882/",
-    "cover": "/library/book/s5804582.webp",
-    "date": "2026-07-03",
-    "rating": 3,
-    "comment": "",
-    "category": "book"
   }
 ]
