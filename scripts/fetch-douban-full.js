@@ -42,15 +42,17 @@ function parseGridItem($item) {
 
 // 解析器：游戏 (List View)
 function parseGameItem($item) {
-  const title = $item.find('.title a').text().trim();
-  const link = $item.find('.title a').attr('href');
-  const cover = $item.find('.pic img').attr('src');
+  const titleLink = $item.find('.game-title a, .title a').first();
+  const title = titleLink.text().trim();
+  const link = titleLink.attr('href');
+  const cover = $item.find('.game-poster img, .pic img').first().attr('src');
 
   // 游戏页面的日期和评分结构不同
   const date = $item.find('.date').text().trim();
-  const ratingClass = $item.find('[class^="allstar"]').attr('class'); // e.g. allstar40
-  const rating = ratingClass ? parseInt(ratingClass.replace(/\D/g, '')) / 10 : 0;
-  const comment = $item.find('.comment').text().trim();
+  const ratingClass = $item.find('[class*="allstar"]').attr('class'); // e.g. rating-star allstar40
+  const ratingMatch = ratingClass?.match(/\ballstar(\d+)\b/);
+  const rating = ratingMatch ? Number(ratingMatch[1]) / 10 : 0;
+  const comment = $item.find('.game-interest-comment, .comment').first().text().trim();
 
   return { title, link, cover, date, rating, comment };
 }
@@ -94,7 +96,7 @@ async function fetchPage(category, start = 0) {
     const items = [];
 
     if (isGame) {
-      $('.game-list .common-item').each((_, el) => {
+      $('.game-list > ul > li, .game-list .common-item').each((_, el) => {
         items.push(parseGameItem($(el)));
       });
     } else if (isBook) {

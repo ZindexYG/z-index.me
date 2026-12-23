@@ -1,5 +1,14 @@
 [
   {
+    "title": "宝可梦 Pokopia ぽこ あ ポケモン",
+    "link": "https://www.douban.com/game/37523504/",
+    "cover": "/library/game/s35454473.jpg",
+    "date": "2026-12-21",
+    "rating": 4,
+    "comment": "玩到第四关的时侯突然有一种疲惫感袭来，感觉都差不多，大约是建房子的时间太久了，种子收成太久了，都是要隔一天，做菜之类的也没太多玩法，自动箱子啥的都要放到一个区域内，被迫要将宝可梦们关在一处，很奇怪，然后买卖什么的也是很随机的，感觉很怪。大约给四分吧，看到一个很可爱的博主写了攻略，仿佛每一处都是新的东西，我想那是真爱了。",
+    "category": "game"
+  },
+  {
     "title": "长安的荔枝 / 长安的荔枝(电影版) / The Lychee Road",
     "link": "https://movie.douban.com/subject/36185502/",
     "cover": "/library/movie/p2926288464.webp",
@@ -258,15 +267,6 @@
     "date": "2026-07-19",
     "rating": 4,
     "comment": "",
-    "category": "movie"
-  },
-  {
-    "title": "八仙！ / 八仙之瞒天过海 / All Wishes Come True!",
-    "link": "https://movie.douban.com/subject/36882191/",
-    "cover": "/library/movie/p2934074566.webp",
-    "date": "2026-07-19",
-    "rating": 4,
-    "comment": "上价值部分还得学学。",
     "category": "movie"
   }
 ]

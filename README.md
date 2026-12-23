@@ -55,6 +55,25 @@ Where to edit
 Static assets
 - Files placed under `public/` are served at the site root. Example: `public/static/blog-placeholder.svg` → `/static/blog-placeholder.svg`.
 
+## Douban collection sync
+
+Use `fetch-douban-full.js` to sync public movie, book, and game collections. Install dependencies first and set `DOUBAN_ID` in the script to your Douban ID.
+
+```bash
+# Merge the latest 30 games into the existing archive by item URL
+node scripts/fetch-douban-full.js recent game
+
+# Sync recent entries for every category
+node scripts/fetch-douban-full.js recent
+
+# Fetch every collected game and replace the game archive
+node scripts/fetch-douban-full.js full game
+```
+
+Categories are `movie`, `book`, and `game`; `tv` is an alias for `movie`. The defaults are full mode and all categories. Each run rebuilds the latest 30 entries across categories and downloads covers as static assets. A 403 stops the sync and preserves existing archives.
+
+The game parser supports the updated list markup: `game-title`, `game-poster`, `rating-star allstarXX`, and `game-interest-comment`. It reads personal ratings and collection dates.
+
 ## License
 
 MIT

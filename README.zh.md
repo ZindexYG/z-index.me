@@ -54,6 +54,25 @@ npm run lint:fix
 静态资源
 - 放在 `public/` 下的文件会被作为根路径静态资源提供，例如 `public/static/blog-placeholder.svg` → `/static/blog-placeholder.svg`。
 
+## 豆瓣收藏同步
+
+使用 `fetch-douban-full.js` 同步公开的影视、图书和游戏收藏。运行前安装依赖，并将脚本中的 `DOUBAN_ID` 改为自己的豆瓣 ID。
+
+```bash
+# 增量同步游戏收藏（抓取最近 30 条，按条目链接合并到旧档）
+node scripts/fetch-douban-full.js recent game
+
+# 增量同步全部分类
+node scripts/fetch-douban-full.js recent
+
+# 全量重抓游戏收藏并替换游戏归档
+node scripts/fetch-douban-full.js full game
+```
+
+可选分类为 `movie`、`book`、`game`；`tv` 等同于 `movie`。不指定模式时默认全量，不指定分类时抓取全部分类。每次运行都会重算跨分类最新的 30 条，封面会下载为站点静态资源。遇到 403 时停止，保留现有归档。
+
+游戏解析已适配新版列表的 `game-title`、`game-poster`、`rating-star allstarXX` 和 `game-interest-comment`，评分取个人评分，日期取收藏日期。
+
 ## 许可证
 
 MIT
